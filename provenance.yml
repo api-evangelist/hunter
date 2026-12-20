@@ -12,35 +12,35 @@ artifacts:
     method: harvested
     evidence: declared in the artifact
   arazzo/hunter-account-guarded-domain-search-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/hunter-combined-enrich-upsert-lead-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/hunter-create-list-add-lead-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/hunter-discover-search-count-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/hunter-domain-search-build-list-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/hunter-domain-search-find-verify-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/hunter-enrich-verify-create-lead-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/hunter-find-verify-add-recipient-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/hunter-find-verify-create-lead-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/hunter-verify-add-to-campaign-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   asyncapi/hunter-webhooks.yml:
     method: searched
     evidence: declared in the artifact
@@ -249,6 +249,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
   integrations/_index.yml:
@@ -461,6 +464,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -522,6 +528,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/hunter-lifecycle.yml:
@@ -705,6 +714,9 @@ artifacts:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/hunter-leads-lists-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/hunter-lists-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/hunter-messages-api-phrasing-overlay.yaml:
